@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Richa
 
-<!--
-**richa2498/richa2498** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔐 Aspiring Cybersecurity Analyst | SOC-focused | Based in [Your City]
 
-Here are some ideas to get you started:
+## Certifications & Training
+- ISC2 CC — Certified in Cybersecurity (in progress)
+- Cisco Cybersecurity Defense Analyst (in progress)
+- IBM SkillsBuild — Cybersecurity Fundamentals 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Learning
+- Incident response & threat monitoring (Cisco CyberOps)
+- Access controls, network security & security operations (CC exam prep)
+- Hands-on SOC skills via TryHackMe
+
+## Projects
+| Project | Description | Status |
+|---|---|---|
+| Phishing Email Analysis | Identifying IOCs in real phishing samples | 🔄 In progress |
+| Home SIEM Lab | Splunk setup + log monitoring | 🔄 Coming soon |
+| CC Exam Study Notes | All 5 domains documented | 🔄 In progress |
+
+## Connect with me
+www.linkedin.com/in/richa-patel-2402
+
+---
+*Open to entry-level SOC Analyst and Junior Security Analyst roles*
