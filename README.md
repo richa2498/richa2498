@@ -1,9 +1,9 @@
 # Hi, I'm Richa
 
-🔐 Aspiring Cybersecurity Analyst | SOC-focused | Based in [Your City]
+🔐 Aspiring Cybersecurity Engineer | SOC-focused | Based in Toronto
 
 ## Certifications & Training
-- ISC2 CC — Certified in Cybersecurity (in progress)
+- ISC2 CC — Certified in Cybersecurity
 - Cisco Cybersecurity Defense Analyst (in progress)
 - IBM SkillsBuild — Cybersecurity Fundamentals 
 
@@ -15,9 +15,9 @@
 ## Projects
 | Project | Description | Status |
 |---|---|---|
-| Phishing Email Analysis | Identifying IOCs in real phishing samples | 🔄 In progress |
+| Phishing Email Analysis | Identifying IOCs in real phishing samples  |
 | Home SIEM Lab | Splunk setup + log monitoring | 🔄 Coming soon |
-| CC Exam Study Notes | All 5 domains documented | 🔄 In progress |
+| All 5 domains documented | 🔄 In progress |
 
 ## Connect with me
 www.linkedin.com/in/richa-patel-2402
